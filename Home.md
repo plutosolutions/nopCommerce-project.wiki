@@ -2,3 +2,6 @@ nopCommerce is the leading of ASP.NET based open-source eCommerce platform. It's
 
 ## Content
 1. [Install nopCommerce and Database](https://github.com/plutosolutions/nopCommerce-project/wiki/Install-nopCommerce)
+
+# Successful Installation
+![nopCommerce](https://github.com/plutosolutions/plutoSolutions-common/blob/master/nopCommerce/1st%20launch.PNG)

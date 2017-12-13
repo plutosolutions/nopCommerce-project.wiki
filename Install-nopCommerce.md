@@ -17,7 +17,7 @@
 * Select Release mode and click run
 * Waiting a few minute and input database information
 
-# Successful Installation
+# Successful nopCommerce Installation
 ![nopCommerce](https://github.com/plutosolutions/plutoSolutions-common/blob/master/nopCommerce/1st%20launch.PNG)
 
 # Database - It contain 116 tables

@@ -3,7 +3,7 @@
 I downloaded nopCommerce from [https://www.nopcommerce.com/downloads.aspx](https://www.nopcommerce.com/downloads.aspx) and setting up in ASP.NET development.
 
 ## Content
-1. [Install nopCommerce and Database](https://github.com/plutosolutions/nopCommerce-project/wiki/Install-nopCommerce)
+1. [Installation](https://github.com/plutosolutions/nopCommerce-project/wiki/Install-nopCommerce)
 
 # Successful Installation
 ![nopCommerce](https://github.com/plutosolutions/plutoSolutions-common/blob/master/nopCommerce/1st%20launch.PNG)

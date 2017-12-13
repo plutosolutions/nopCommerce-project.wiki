@@ -9,7 +9,7 @@
 ## Database
 * Microsoft SQL Server (64-bit)
 
-# Procedure
+# Installation
 * Download nopCommerce with source code from https://www.nopcommerce.com/downloads.aspx
 * Open it in Visual Studio 2017
 * Select project Nop.Web in folder Presentation, and Rebuild

@@ -7,9 +7,11 @@ I downloaded nopCommerce from [https://www.nopcommerce.com/downloads.aspx](https
 
 
 ## About
-Pluto Solutions provide a full time work of **offshore development** and **remote work** for full stack development, front-end development, back-end development, QA, and automation testing. 
+We are living in Chiang Mai of Northern Thailand and working about Remote work, full stack development, offshore development, website development, ASP.NET MVC, ASP.NET Core, C#.NET, Angular, React, webpack, modern JavaScript. Feel free to contact us. 
 
-We are living in Chiang Mai, a creative city of Northern Thailand.
+Our works relevant to Full Stack Developer, Front-End Developer, JavaScript Developer, Senior Software Developer, Senior QA Automation Tester, Software Development Manager
+
+We are working on ASP.NET MVC, ASP.NET Core, C#.NET, Web API, PHP, Java, Entity Framework, LINQ, node.js, webpack, modern JavaScript applications, Angular, and React. 
 
 ## Contact
 * Website http://www.plutosols.com

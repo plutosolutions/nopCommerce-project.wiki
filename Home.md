@@ -5,13 +5,12 @@ I downloaded nopCommerce from [https://www.nopcommerce.com/downloads.aspx](https
 ## Content
 1. [Installation](https://github.com/plutosolutions/nopCommerce-project/wiki/Install-nopCommerce)
 
-
 ## About
-We are living in Chiang Mai of Northern Thailand and working about Remote work, full stack development, offshore development, website development, ASP.NET MVC, ASP.NET Core, C#.NET, Angular, React, webpack, modern JavaScript. Feel free to contact us. 
+We are living in Chiang Mai of Northern Thailand. We are passionate in Software Development, Research and Development the latest technology. We are currently working about Remote work, full stack development, offshore development, website development, and custom software development. Feel free to contact us.
 
-Our works relevant to Full Stack Developer, Front-End Developer, JavaScript Developer, Senior Software Developer, Senior QA Automation Tester, Software Development Manager
+Our works relevant to Full Stack Developer, Front-End Developer, JavaScript Developer, Senior Software Developer, and Senior QA Automation Tester.
 
-We are working on ASP.NET MVC, ASP.NET Core, C#.NET, Web API, PHP, Java, Entity Framework, LINQ, node.js, webpack, modern JavaScript applications, Angular, and React. 
+We are working on ASP.NET MVC, ASP.NET Core, C#.NET, Web API, PHP, Java, Entity Framework, LINQ, Node.js, webpack,JavaScript Development, ES5 and ES6, TypeScript, Angular JS, Angular 2.0+, React, and Redux.
 
 ## Contact
 * Website http://www.plutosols.com

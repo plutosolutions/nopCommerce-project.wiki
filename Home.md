@@ -11,5 +11,4 @@ nopCommerce is the leading of ASP.NET based open-source eCommerce platform. It's
 
 We downloaded nopCommerce from [www.nopcommerce.com](https://goo.gl/KFynqp) and setting up in ASP.NET development.
 
-## Content
-1. [Installation](https://goo.gl/oUBoSa)
+[Installation](https://goo.gl/oUBoSa)
